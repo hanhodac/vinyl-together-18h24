@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vinyl Together — Một nhà</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="top">
+      <div class="brand">VINYL TOGETHER · ĐIỆN THOẠI · 2 NGƯỜI</div>
+      <div id="roomLabel" class="room">ROOM ———</div>
+    </div>
+
+    <section class="turntable" aria-label="Vinyl record player">
+      <div class="plinth">
+        <div class="metal-strip"></div>
+        <div id="recordArea" class="record-area" aria-label="Kéo tonearm vào đĩa">
+          <div id="record" class="record">
+            <div class="grooves"></div>
+            <div class="label"><span>DA LAB</span><b>MỘT NHÀ</b></div>
+            <div class="spindle"></div>
+          </div>
+        </div>
+
+        <div id="tonearm" class="tonearm">
+          <div class="arm-base"></div>
+          <div class="arm"></div>
+          <div class="headshell"></div>
+          <div class="needle"></div>
+        </div>
+
+        <div class="controls">
+          <div class="light"></div>
+          <div class="knob"></div>
+          <div class="knob small"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="status">
+      <div id="headline">Đang chờ người thứ hai…</div>
+      <div id="subline">Cả hai hãy kéo tonearm xuống đĩa.</div>
+      <div class="people">
+        <span id="person1" class="person">● Người 1</span>
+        <span id="person2" class="person">● Người 2</span>
+      </div>
+    </section>
+
+    <button id="share" class="share">Sao chép link phòng</button>
+    <button id="reset" class="reset hidden">Phát lại</button>
+    <audio id="audio" preload="auto" src="/music.mp3"></audio>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+<div class="device-notice">Phiên bản điện thoại · 2 người.</div></body>
+</html>
